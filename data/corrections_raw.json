@@ -52250,5 +52250,53 @@
     "news_category": "health",
     "correction_type": "factual_error",
     "time_to_correct_hours": 27.85
+  },
+  {
+    "id": 1796205279699,
+    "date": "2026-11-29T17:00:23+01:00",
+    "title": "Leste julehefter for å døyve hjemlengselen",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse: I en tidligere versjon av artikkelen står det at 91 Stomperud er det mestselgende juleheftet i Norge. Det er det mest solgte juleheftet til Egmont, men Pondus er det mestselgende juleheftet totalt i Norge. Feilen ble rettet 02.12.2026.",
+    "correction": "Rettelse: I en tidligere versjon av artikkelen står det at 91 Stomperud er det mestselgende juleheftet i Norge. Det er det mest solgte juleheftet til Egmont, men Pondus er det mestselgende juleheftet totalt i Norge. Feilen ble rettet 02.12.2026.",
+    "url": "https://www.nrk.no/sorlandet/julehefter_-misjonaerbarnet-espen-leste-knoll-og-tott-da-han-fikk-hjemlengsel-1.18081110",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796205280472,
+    "date": "2026-11-30T18:09:55+01:00",
+    "title": "Hektisk kamp for å få flyene til den nye storflyplassen",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: NRK skrev ved første publisering at den nye flyplassen i Rana risikerer å ende opp uten fly. Det stemmer ikke. Widerøe vil fortsatt fly til Mo i Rana, selv om SAS og Norwegian eventuelt dropper ruter dit.Vi skrev også at SAS har sagt nei til å fly til Mo i Rana. Det stemmer heller ikke. SAS har tidligere sagt at de må se an markedet før de tar en avgjørelse.",
+    "correction": "RETTELSE: NRK skrev ved første publisering at den nye flyplassen i Rana risikerer å ende opp uten fly. Det stemmer ikke. Widerøe vil fortsatt fly til Mo i Rana, selv om SAS og Norwegian eventuelt dropper ruter dit.Vi skrev også at SAS har sagt nei til å fly til Mo i Rana. Det stemmer heller ikke. SAS har tidligere sagt at de må se an markedet før de tar en avgjørelse.",
+    "url": "https://www.nrk.no/nordland/kampen-mot-klokka_-klarer-mo-i-rana-og-garantere-for-nok-flyseter-til-norwegian-1.18090761",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796205519043,
+    "date": "2026-12-02T08:59:29.348Z",
+    "title": "Utsetter åpningen av E18 mellom Rugtvet og Langangen",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/utsetter-apningen-av-e18-mellom-rugtvet-og-langangen-1534612",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796205596756,
+    "date": "2026-12-02T09:37:56.196Z",
+    "title": "Styrker kollektivtilbudet til Askøy og Sotra",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/styrker-kollektivtilbudet-til-askoy-og-sotra-1534620",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
