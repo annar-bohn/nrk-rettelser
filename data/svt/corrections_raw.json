@@ -5614,5 +5614,20 @@
     "news_category": "politics",
     "correction_type": "factual_error",
     "time_to_correct_hours": 0.33
+  },
+  {
+    "id": 1796307960411,
+    "url": "https://www.svt.se/nyheter/lokalt/stockholm/politikerna-om-kritiserade-skolskjutsen-i-stockholm-talamodet-slut",
+    "date": "2026-12-02T16:48:08+01:00",
+    "title": "Politikerna om kritiserade skolskjutsen i Stockholm: Tålamodet slut",
+    "correction": "Problemen med Cabonlines körningar är inte nya. Bolaget har haft avtal med Stockholms stad om skolskjuts sedan 2022. Under våren 2025 började staden föra en tätare dialog med företaget om brister i transporterna. I oktober samma år skickades en formell begäran om rättelse. Kritiken gällde bland annat förseningar, felaktiga bomkörningar, bristande förarkontinuitet och kommunikation.",
+    "correction_text_raw": "Problemen med Cabonlines körningar är inte nya. Bolaget har haft avtal med Stockholms stad om skolskjuts sedan 2022. Under våren 2025 började staden föra en tätare dialog med företaget om brister i transporterna. I oktober samma år skickades en formell begäran om rättelse. Kritiken gällde bland annat förseningar, felaktiga bomkörningar, bristande förarkontinuitet och kommunikation.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/lokalt/stockholm",
+    "publication_date": "2026-12-02T16:48:08+01:00",
+    "modified_date": "2026-12-02T16:51:46+01:00"
   }
 ]
