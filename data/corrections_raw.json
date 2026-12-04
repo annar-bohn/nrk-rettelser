@@ -52354,5 +52354,29 @@
     "correction_date": null,
     "news_category": "local",
     "correction_type": "other"
+  },
+  {
+    "id": 1796415078696,
+    "date": "2026-12-04T11:07:35.649Z",
+    "title": "Regjeringa ønsker å bruke 25 millioner på villaksen",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Oppdatert: I en tidligere versjon av saken sto det at regjeringaskalbruke 25 millioner. Men først må det bli enighet om statsbudsjettet.",
+    "correction": "Oppdatert: I en tidligere versjon av saken sto det at regjeringaskalbruke 25 millioner. Men først må det bli enighet om statsbudsjettet.",
+    "url": "https://www.nrk.no/artikkel/regjeringa-onsker-a-bruke-25-millioner-pa-villaksen-1534920",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796415314125,
+    "date": "2026-12-04T13:07:41.663Z",
+    "title": "Frontkollisjon på E16: To personer kritisk skadd",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/frontkollisjon-pa-e16-to-personer-kritisk-skadd-1534951",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
