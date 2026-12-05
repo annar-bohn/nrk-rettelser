@@ -52432,5 +52432,17 @@
     "news_category": "politics",
     "correction_type": "other",
     "time_to_correct_hours": 7.75
+  },
+  {
+    "id": 1796514278692,
+    "date": "2026-12-05T07:11:21.852Z",
+    "title": "NRK erfarer: Liland i nytt møte med Støre lørdag",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/nrk-erfarer-liland-i-nytt-mote-med-store-lordag-1535003",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
