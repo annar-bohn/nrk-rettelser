@@ -5674,12 +5674,23 @@
     "title": "Trump godkänner arkebusering av dödsdömd",
     "correction": "Rättelse: I en tidigare version av artikeln stod det felaktigt att Nidal Hasan är dömd för terrorbrott.",
     "correction_text_raw": "Rättelse: I en tidigare version av artikeln stod det felaktigt att Nidal Hasan är dömd för terrorbrott.",
-    "qa_status": "pending",
+    "qa_status": "genuine_correction",
     "auto": true,
     "source": "sitemap",
     "outlet": "svt",
     "section": "nyheter/utrikes",
     "publication_date": "2026-10-07T09:53:36+02:00",
-    "modified_date": "2026-12-05T16:09:04+01:00"
+    "modified_date": "2026-12-05T16:09:04+01:00",
+    "headline": "Trump godkänner arkebusering av dödsdömd",
+    "intro_text": "2013 dömdes Nidal Hasan till döden efter massakern på en militärbas i Texas 2009. Nu har USA:s president Donald Trump godkänt att han ska avrättas genom arkebusering, uppger Pentagon.",
+    "journalist": "Jesper Brännmark",
+    "responsible_editor": "Karin Ekman",
+    "article_body": "Nidal Hasan dömdes till döden för mord 2013. Foto: Brigitte Woosley / AP via TT Trump godkänner arkebusering av dödsdömd Uppdaterad igår 16:09 Publicerad 7 oktober 2026 2013 dömdes Nidal Hasan till döden efter massakern på en militärbas i Texas 2009. Nu har USA:s president Donald Trump godkänt att han ska avrättas genom arkebusering, uppger Pentagon. Den amerikanske armépsykiatern Nidal Hasan sköt ihjäl 13 personer och skadade 31 på basen Fort Hood i Texas 2009. Soldaten har själv beskrivit attacken som en hämnd mot USA:s krig i Afghanistan. I samband med ingripandet skadades Nidal Hasan svårt och blev förlamad från midjan och nedåt. Ska skjutas av exekutionspatrull 2013 dömdes Hasan till döden för mord. Då beslutade militärdomstolen att han skulle avrättas med giftinjektion. Sedan dess har hans advokater försökt få dödsdomen ändrad och så sent som förra året avslog högsta domstolen hans ansökan om ny prövning. Nu har USA:s president Donald Trump godkänt att en exekutionspatrull ska skjuta honom till döds – så kallat arkebusering. Beslutet godkändes på rekommendation av försvarsminister Pete Hegseth, uppger Pentagons presstalesperson. När avrättningen ska ske är upp till arméministern. Första gången sedan 1945 Om domen verkställs blir det den första militära avrättningen i USA sedan 1961 – och den första genom arkebusering inom det amerikanska militärväsendet sedan 1945. Tidigare i år godkände Trumpadministrationen arkebusering som en federal avrättningsmetod, vilket tidigare endast varit tillåten i ett fåtal delstater. Införandet gjordes efter ökade svårigheter att köpa in preparat för giftinjektioner och återkommande tekniska problem vid genomföranden av dessa. Kvinna skulle avrättas – misslyckades Beslutet kommer bara dagar efter den misslyckade avrättningen med giftinjektion av Christa Pike, som skulle bli den första kvinnan i Tennessee att avrättas på över 200 år. Pike, som dömdes till döden för ett mord som utfördes 1995, överlevde två misslyckade försök att injicera giftet. Hon fördes till sjukhus där hon under flera dagar låg medvetslös. På onsdagen meddelade hennes advokater att hon ”mot alla odds är vid medvetande, kan tala och fortsätter att få livsviktig medicinsk vård”. Rättelse: I en tidigare version av artikeln stod det felaktigt att Nidal Hasan är dömd för terrorbrott. Javascript är avstängt Javascript måste vara påslaget för att kunna spela video Läs mer om webbläsarstöd SVT:s USA-korrespondent Carl Fridh Kleberg om reaktionerna efter de misslyckade avrättningsförsöken. Från 1/10-26. Foto: SVT Dödsdömd släppt efter 40 år Förra veckan rapporterade CBS news om 71-årige Douglas Stewart Carter i Utah, som släppts mot borgen efter att ha suttit över 40 år i fängelse dömd till döden för mord. Beslutet fattades efter att en ny dna-analys visat att Carter inte kan kopplat till blodet som hittades på brottsplatsen. I stället baserades domen på två vittnen som påstod att han skrutit om mordet. Carter har hela tiden nekat till brott. Donald Trump Dödsstraff USA Relaterat 2 min Oklart om Pike ska avrättas – har vaknat på sjukhus 6 oktober 2026 USA: Ska återinföra arkebusering i federala avrättningar 24 april 2026 Armépsykiater misstänks för massaker 6 november 2009 Jesper Brännmark Ansvarig utgivare: Karin Ekman Uppdaterad 5 december 2026 kl 16:09 Publicerad 7 oktober 2026 kl 09:53 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+    "correction_description": "SVT har korrigerat en felaktig uppgift om att Nidal Hasan dömts för terrorbrott.",
+    "correction_text_extract": "Rättelse: I en tidigare version av artikeln stod det felaktigt att Nidal Hasan är dömd för terrorbrott.",
+    "correction_date": "2026-10-07",
+    "news_category": "world",
+    "correction_type": "factual_error",
+    "time_to_correct_hours": 1423.26
   }
 ]
