@@ -52458,5 +52458,41 @@
     "news_category": "politics",
     "correction_type": "other",
     "time_to_correct_hours": 12.06
+  },
+  {
+    "id": 1796666580499,
+    "date": "2026-12-06T06:41:51.991Z",
+    "title": "Aldri før har så mange besøkt overgrepsmottaket – mange oppsøker aldri hjelp",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: I en tidligere versjon publiserte NRK en graf med antall besøk på overgrepsmottak i Norge sett opp mot befolkningstall. Denne grafen ble misvisende da mottakene dekker større områder. Den er nå fjernet.",
+    "correction": "RETTELSE: I en tidligere versjon publiserte NRK en graf med antall besøk på overgrepsmottak i Norge sett opp mot befolkningstall. Denne grafen ble misvisende da mottakene dekker større områder. Den er nå fjernet.",
+    "url": "https://www.nrk.no/artikkel/aldri-for-har-sa-mange-besokt-overgrepsmottaket-mange-oppsoker-aldri-hjelp-1533846",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796666591305,
+    "date": "2026-12-06T21:27:06.908Z",
+    "title": "Uvêr i Gaza: – Trur mange barn kjem til å døy",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Presisering: I den første versjonen av denne artikkelen stod det at «grensa til Gaza er i stor grad stengd for internasjonal naudhjelp». Denne setninga er endra til: «Israelske styresmakter avgrensar framleis kva for naudhjelp som kan kome inn til Gaza frå utlandet». | Endring:Artikkelen er oppdatert medsvar frå den israelske ambassaden i Noreg.",
+    "correction": "Presisering: I den første versjonen av denne artikkelen stod det at «grensa til Gaza er i stor grad stengd for internasjonal naudhjelp». Denne setninga er endra til: «Israelske styresmakter avgrensar framleis kva for naudhjelp som kan kome inn til Gaza frå utlandet». | Endring:Artikkelen er oppdatert medsvar frå den israelske ambassaden i Noreg.",
+    "url": "https://www.nrk.no/artikkel/uver-i-gaza-trur-mange-barn-kjem-til-a-doy-1535004",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796666617173,
+    "date": "2026-12-07T12:09:39+01:00",
+    "title": "Kjørte fra politiet i båt – utløste stor redningsaksjon på Nordmøre",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "I en tidligere versjon av saken skrev NRK at båten var stjålet på bakgrunn av opplysninger fra politiet.",
+    "correction": "I en tidligere versjon av saken skrev NRK at båten var stjålet på bakgrunn av opplysninger fra politiet.",
+    "url": "https://www.nrk.no/mr/satte-i-gang-full-redningsaksjon-pa-nordmore-etter-fritidsbat-med-tre-personer-1.18094221",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
