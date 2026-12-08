@@ -52588,5 +52588,17 @@
     "news_category": "politics",
     "correction_type": "factual_error",
     "time_to_correct_hours": 5.25
+  },
+  {
+    "id": 1796770454005,
+    "date": "2026-12-08T04:09:51.832Z",
+    "title": "Omstridte AfD får regjeringsmakt i Sachsen-Anhalt",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "PRESISERING:I en tidligere versjon av denne artikkelen stod det at tysk etterretning mener AfD er et høyreekstremt parti. Sikkerhetstjenesten i Tyskland har klassifisert AfD som ekstremistisk. Dette ble tilbakevist av en domstol i Köln,men saken er anket. Flere av lokalpartiene til AfD blir fremdeles sett på som ekstremistisk og er under overvåking av sikkerhetsmyndighetene.Endring gjort 08.12.26 klokken 08.05 og 09.07.",
+    "correction": "PRESISERING:I en tidligere versjon av denne artikkelen stod det at tysk etterretning mener AfD er et høyreekstremt parti. Sikkerhetstjenesten i Tyskland har klassifisert AfD som ekstremistisk. Dette ble tilbakevist av en domstol i Köln,men saken er anket. Flere av lokalpartiene til AfD blir fremdeles sett på som ekstremistisk og er under overvåking av sikkerhetsmyndighetene.Endring gjort 08.12.26 klokken 08.05 og 09.07.",
+    "url": "https://www.nrk.no/artikkel/omstridte-afd-far-regjeringsmakt-i-sachsen-anhalt-1534949",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
