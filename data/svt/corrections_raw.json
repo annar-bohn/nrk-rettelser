@@ -5700,7 +5700,7 @@
     "title": "Nu kommer ett typsnitt som AI inte ska kunna läsa",
     "correction": "Förtydligande: Artikeln har uppdaterats med information om att AI-system som kan läsa av text i bild kan läsa av ord.",
     "correction_text_raw": "Förtydligande: Artikeln har uppdaterats med information om att AI-system som kan läsa av text i bild kan läsa av ord.",
-    "qa_status": "pending",
+    "qa_status": "genuine_correction",
     "auto": true,
     "source": "sitemap",
     "outlet": "svt",
@@ -5712,7 +5712,12 @@
     "journalist": "Lydia Farran-Lee",
     "responsible_editor": "Karolina Andersson",
     "article_body": "Javascript är avstängt Javascript måste vara påslaget för att kunna spela video Läs mer om webbläsarstöd Designern: ”AI är det största hotet”. Foto: SVT Nu kommer ett typsnitt som AI inte ska kunna läsa Uppdaterad idag 15:18 Publicerad 5 december 2026 Typsnittet heter Sans AI och ska skydda onlinepublicerat material från att skrapas av AI-aggregatorer. Tekniken bakom typsnittet Sans AI har tagits fram av australiska Royal Melbourne Institue of Technology, RMIT . I en text på högskolans hemsida förklarar man att typsnittet ändrar ”det som är bakom bokstäverna”. Varje tecken byts ut mot en slumpmässig, hemlig kod som bara skaparens dokument kan ändra till dess rätta form. ”För läsaren ser det ut som vanligt, men om det kopieras eller skrapas ser det ut som nonsens”, skriver RMIT. Typsnittet har tagits fram för manusförfattare, journalister, poeter med flera som har starkt intresse av att skydda sin text. RMIT skriver att AI-system som har förmågan att känna igen text i bilder fortfarande kan läsa av texten. ”Sans AI:s syfte är att stoppa passiv skrapning i stor skala”, står det på hemsidan. Finska Eino Korkala och Daniel Coull från Sydafrika har tagit fram designen för hur typsnittet ska se ut och har inspirerats av courier – ett standardtypsnitt för filmmanus med en känsla av skrivmaskinstext. – Behovet av det här verktyget uppstod under manusförfattarstrejken när många manusförfattare i Hollywood uttryckte oro för att deras originalmanus skulle användas för att träna AI-språkmodeller, säger Eino Korkala. Se intervjun med Eino Korkala och Daniel Coull i klippet. Förtydligande: Artikeln har uppdaterats med information om att AI-system som kan läsa av text i bild kan läsa av ord. Artificiell intelligens Film Lydia Farran-Lee Stella Reveman Cornell Ansvarig utgivare: Karolina Andersson Uppdaterad 7 december 2026 kl 15:18 Publicerad 5 december 2026 kl 05:30 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-    "time_to_correct_hours": 57.81
+    "time_to_correct_hours": 57.81,
+    "correction_description": "Artikeln har förtydligats med information om att AI-system som kan läsa text i bild fortfarande kan läsa av ord, vilket begränsar typsnittets skyddseffekt.",
+    "correction_text_extract": "Förtydligande: Artikeln har uppdaterats med information om att AI-system som kan läsa av text i bild kan läsa av ord.",
+    "correction_date": "2026-12-07",
+    "news_category": "culture",
+    "correction_type": "missing_context"
   },
   {
     "id": 1796667166884,
@@ -5721,7 +5726,7 @@
     "title": "Narkosresultat i Sundsvall lyfts fram som nationellt föredöme",
     "correction": "Rättelse: I den första versionen av texten stod det att det handlade om en ny metod, det stämmer inte. Det som Operation Sundsvall har gjort är att byta från narkos med gas till narkos som ges via dropp, en metod som använts i över 20 år, det som sticker ut är att de samtidigt förändrade smärtlindringen under och efter operationen.",
     "correction_text_raw": "Rättelse: I den första versionen av texten stod det att det handlade om en ny metod, det stämmer inte. Det som Operation Sundsvall har gjort är att byta från narkos med gas till narkos som ges via dropp, en metod som använts i över 20 år, det som sticker ut är att de samtidigt förändrade smärtlindringen under och efter operationen.",
-    "qa_status": "pending",
+    "qa_status": "genuine_correction",
     "auto": true,
     "source": "sitemap",
     "outlet": "svt",
@@ -5733,7 +5738,12 @@
     "journalist": "Ylva Holmgren",
     "responsible_editor": "Kristin Hånell",
     "article_body": "Javascript är avstängt Javascript måste vara påslaget för att kunna spela video Läs mer om webbläsarstöd Överläkare Mattias Larsson visar hur det går till på operationsavdelningen i Sundsvall. Foto: Peter Nässén/SVT Narkosresultat i Sundsvall lyfts fram som nationellt föredöme Uppdaterad idag 08:11 Publicerad 4 december 2026 Genom att skippa narkosgaser till förmån för dropp, en metod som använts sen lång tid tillbaka, har operationsavdelningen i Sundsvall minskat patienternas besvär dramatiskt – och lyfts nu fram som ett nationellt föredöme. – Lite förvånande så blev det betydligt mycket bättre än vad vi hade förväntat oss, säger överläkaren Mattias Larsson. Operationsavdelningen i Sundsvall lyfts nu fram som ett nationellt föredöme av Svenskt Perioperativt Register (SPOR). Genom att byta ut narkosgaser mot läkemedel via dropp, det är inte en ny metod. – Lite förvånande så blev det betydligt mycket bättre än vad vi hade förväntat oss, där andelen som var helt smärtfria ökade ganska kraftigt, säger Mattias Larsson, överläkare och medicinskt ledningsansvarig läkare vid operationsavdelningen i Sundsvall. Mer besvär än i övriga landet Förändringen inleddes efter att registerdata visat att patienterna i Sundsvall hade något mer besvär än riksgenomsnittet. Uppföljningen av över 700 operationer visar att andelen helt smärtfria patienter har ökat från cirka 50 till knappt 70 procent, samtidigt som illamåendet vid bröstoperationer har mer än halverats och smärtnivåerna vid galloperationer sjunkit markant. – Vi tittar ständigt på hur vi jobbar och de resultat vi har, säger Mattias Larsson. Enligt honom innebär mindre smärta och illamående att patienterna kan åka hem snabbare, vilket ger kortare vårdtider och minskade kostnader för både sjukhus och samhälle. Framöver planerar avdelningen att undersöka om arbetssättet kan införas vid fler typer av operationer. Rättelse: I den första versionen av texten stod det att det handlade om en ny metod, det stämmer inte. Det som Operation Sundsvall har gjort är att byta från narkos med gas till narkos som ges via dropp, en metod som använts i över 20 år, det som sticker ut är att de samtidigt förändrade smärtlindringen under och efter operationen. Region Västernorrland Sundsvall Relaterat 2 min Färre stick kan ge bättre vård – patienter förlorar blod i onödan 10 juni 2026 1 min Så kan ny forskning hjälpa anorexipatienter i Sundsvall 13 februari 2026 Ylva Holmgren Peter Nässén Ansvarig utgivare: Kristin Hånell Uppdaterad 7 december 2026 kl 08:11 Publicerad 4 december 2026 kl 05:30 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
-    "time_to_correct_hours": 74.69
+    "time_to_correct_hours": 74.69,
+    "correction_description": "SVT förtydligar att metoden med narkos via dropp inte är ny, utan att det är kombinationen med förändrad smärtlindring som är det unika.",
+    "correction_text_extract": "Rättelse: I den första versionen av texten stod det att det handlade om en ny metod, det stämmer inte. Det som Operation Sundsvall har gjort är att byta från narkos med gas till narkos som ges via dropp, en metod som använts i över 20 år, det som sticker ut är att de samtidigt förändrade smärtlindringen under och efter operationen.",
+    "correction_date": "2026-12-04",
+    "news_category": "health",
+    "correction_type": "factual_error"
   },
   {
     "id": 1796722026650,
@@ -5742,12 +5752,23 @@
     "title": "Man åtalas för förberedelse till terroristbrott",
     "correction": "Rättelse: I en tidigare version stod att mannen är 26 år, Åklagarmyndigheten har nu uppdaterat sitt pressmeddelande med att han är 36.",
     "correction_text_raw": "Rättelse: I en tidigare version stod att mannen är 26 år, Åklagarmyndigheten har nu uppdaterat sitt pressmeddelande med att han är 36.",
-    "qa_status": "pending",
+    "qa_status": "genuine_correction",
     "auto": true,
     "source": "sitemap",
     "outlet": "svt",
     "section": "nyheter/lokalt/skane",
     "publication_date": "2026-12-08T09:48:20+01:00",
-    "modified_date": "2026-12-08T10:09:51+01:00"
+    "modified_date": "2026-12-08T10:09:51+01:00",
+    "headline": "Man åtalas för förberedelse till terroristbrott",
+    "intro_text": "En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott, bland annat riktat mot en synagoga i Malmö, meddelar Åklagarmyndigheten.",
+    "journalist": "TT",
+    "responsible_editor": "Göran Eklund",
+    "article_body": "En synagoga i Malmö ska ha varit ett av de tilltänkta målen i terrorförberedelserna. Nu åtalas en person misstänkt för förberedelser. Foto: Johan Nilsson / TT Man åtalas för förberedelse till terroristbrott Uppdaterad idag 10:09 Publicerad idag 09:48 En 36-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott, bland annat riktat mot en synagoga i Malmö, meddelar Åklagarmyndigheten. De misstänkta brotten ska ha begåtts under mars och april i år. Det handlar bland annat om att den åtalade personen tagit emot och vidarebefordrat så kallade målvalspaket bestående av namn på målen, fotografier, adresser och kartbilder rörande de aktuella platserna och personen. Målen ska ha varit en synagogor i Köln och Malmö samt en svensk person med koppling till den judiska församlingen. Kopplas till terroristorganisation Brotten kopplas av åklagaren till terroristorganisationen Harakat Ashab al-Yamin al-Islamiyas (HAYI). Åklagarmyndigheten beskriver HAYI som kopplad till den iranska regimen och har legat bakom flera attentat i Europa under tidsperioden då dessa brott planerades. – Det är min uppfattning att den tilltalade har spelat en nyckelroll kring förberedelserna av terroristbrotten när han har kommunicerat med ledningen för HAYI och ett antal personer som kan kopplas till gärningen. Utredningen som har bedrivits av Säkerhetspolisen har innehållit omfattande analyser av digital kommunikation och nära samverkan med andra länder, säger senior åklagare Carl Mellberg vid Riksenheten för säkerhetsmål. Rättelse: I en tidigare version stod att mannen är 26 år, Åklagarmyndigheten har nu uppdaterat sitt pressmeddelande med att han är 36. Terroristbrott TT Otto Gäddnäs Ansvarig utgivare: Göran Eklund Uppdaterad 8 december 2026 kl 10:09 Publicerad 8 december 2026 kl 09:48 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+    "correction_description": "Mannens ålder har korrigerats från 26 till 36 år.",
+    "correction_text_extract": "Rättelse: I en tidigare version stod att mannen är 26 år, Åklagarmyndigheten har nu uppdaterat sitt pressmeddelande med att han är 36.",
+    "correction_date": "2026-12-08",
+    "news_category": "crime",
+    "correction_type": "wrong_number",
+    "time_to_correct_hours": 0.36
   }
 ]
