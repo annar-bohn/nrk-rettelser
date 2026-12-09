@@ -52614,5 +52614,29 @@
     "news_category": "politics",
     "correction_type": "factual_error",
     "time_to_correct_hours": 12.83
+  },
+  {
+    "id": 1796806554996,
+    "date": "2026-12-08T06:42:30.375Z",
+    "title": "Nye Nasa-bilder viser Melkeveiens indre",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse: I en tidligere versjon av denne artikkelen sto det at det sorte hullet Sagittarius A* er rundt 4 millioner ganger solas størrelse. Det riktige er at Sagittarius A* har 4 millioner ganger større masse enn sola. Feilen ble rettet 9.12 kl. 08.30.",
+    "correction": "Rettelse: I en tidligere versjon av denne artikkelen sto det at det sorte hullet Sagittarius A* er rundt 4 millioner ganger solas størrelse. Det riktige er at Sagittarius A* har 4 millioner ganger større masse enn sola. Feilen ble rettet 9.12 kl. 08.30.",
+    "url": "https://www.nrk.no/artikkel/nye-nasa-bilder-viser-melkeveiens-indre-1535254",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796806555751,
+    "date": "2026-12-08T07:54:45.615Z",
+    "title": "Politiaksjon mot okkupanter i Asker",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: I en tidligere versjon av denne saken brukte vi et bilde av en annen bygning enn den som er okkupert. Bildet er nå fjernet.",
+    "correction": "RETTELSE: I en tidligere versjon av denne saken brukte vi et bilde av en annen bygning enn den som er okkupert. Bildet er nå fjernet.",
+    "url": "https://www.nrk.no/artikkel/politiaksjon-mot-okkupanter-i-asker-1535262",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
