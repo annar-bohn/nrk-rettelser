@@ -52718,5 +52718,65 @@
     "news_category": "crime",
     "correction_type": "wrong_number",
     "time_to_correct_hours": 27.64
+  },
+  {
+    "id": 1796939043660,
+    "date": "2026-12-10T12:20:40.517Z",
+    "title": "Influensa- og koronasmitten øker før jul",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: I en tidligere utgave oppgav artikkelen feil antall døde i uke 48. Det korrekte er 8 dødsfall assosiert med influensa. Dette ble rettet 10.12 kl. 16.54.",
+    "correction": "RETTELSE: I en tidligere utgave oppgav artikkelen feil antall døde i uke 48. Det korrekte er 8 dødsfall assosiert med influensa. Dette ble rettet 10.12 kl. 16.54.",
+    "url": "https://www.nrk.no/artikkel/influensa-og-koronasmitten-oker-for-jul-1535605",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796939078848,
+    "date": "2026-12-08T16:06:32+01:00",
+    "title": "Staten innrømmer diskriminering, men slipper å betale oppreisning",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "I en tidligere versjon av saken sto det at staten hadde innrømma å ha utsatt Awon Amidu for rasisme. Politidirektoratet påpeker at det som er erkjent er krenking av rettigheter etterEMK art. 14 jf. art. 8. Denne artikkelen handler om diskriminering og nevner flere ting.Blant annet «på bakgrunn av rase, farge, språk eller religion».",
+    "correction": "I en tidligere versjon av saken sto det at staten hadde innrømma å ha utsatt Awon Amidu for rasisme. Politidirektoratet påpeker at det som er erkjent er krenking av rettigheter etterEMK art. 14 jf. art. 8. Denne artikkelen handler om diskriminering og nevner flere ting.Blant annet «på bakgrunn av rase, farge, språk eller religion».",
+    "url": "https://www.nrk.no/trondelag/awon-amidu-har-inngatt-forlik-med-staten-etter-diskriminering-1.18094633",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796939147371,
+    "date": "2026-12-10T07:15:35.876Z",
+    "title": "Elevundersøkelsen: En av ti syvendeklassinger opplever mobbing",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/elevundersokelsen-en-av-ti-syvendeklassinger-opplever-mobbing-1535557",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796939222657,
+    "date": "2026-12-10T14:05:37.109Z",
+    "title": "Israel har fått ny statsminister og ny regjering",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/israel-har-fatt-ny-statsminister-og-ny-regjering-1535563",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796939326474,
+    "date": "2026-12-10T11:50:40.158Z",
+    "title": "Pillay: Jeg har blitt demonisert",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/pillay-jeg-har-blitt-demonisert-1535578",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
