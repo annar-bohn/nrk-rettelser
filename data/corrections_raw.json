@@ -52666,5 +52666,29 @@
     "news_category": "local",
     "correction_type": "wrong_image",
     "time_to_correct_hours": 22.38
+  },
+  {
+    "id": 1796868231481,
+    "date": "2026-12-08T21:39:03.528Z",
+    "title": "Afghanistan med hevnangrep mot Pakistan",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse: I en tidligere utgave av saken skrev NRK at 24 pakistanske militære ble drept i det afghanske luftangrepet natt til tirsdag. Det riktige er at 24 pakistanere har blitt drept eller såret. Dette ble rettet klokka 14.28 onsdag.",
+    "correction": "Rettelse: I en tidligere utgave av saken skrev NRK at 24 pakistanske militære ble drept i det afghanske luftangrepet natt til tirsdag. Det riktige er at 24 pakistanere har blitt drept eller såret. Dette ble rettet klokka 14.28 onsdag.",
+    "url": "https://www.nrk.no/artikkel/afghanistan-med-hevnangrep-mot-pakistan-1535371",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1796868232246,
+    "date": "2026-12-08T06:27:06+01:00",
+    "title": "Skam hindrer unge fra å varsle om nakenbilder: – Unge har et ansvar",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse 09.12.2026 klokka 10.05: I en tidligere versjon av denne artikkelen stod det i ingressen at opp mot en av tre jenter har opplevd seksuell utpressing. Det er feil. Det riktige er at 10 prosent av jenter har opplevd press eller trusler om seksuelle handlinger.",
+    "correction": "Rettelse 09.12.2026 klokka 10.05: I en tidligere versjon av denne artikkelen stod det i ingressen at opp mot en av tre jenter har opplevd seksuell utpressing. Det er feil. Det riktige er at 10 prosent av jenter har opplevd press eller trusler om seksuelle handlinger.",
+    "url": "https://www.nrk.no/rogaland/ny-rapport-om-nakenbilder-pa-nett_-jenter-trues-med-deling-_-gutter-presses-for-penger-1.18089334",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
