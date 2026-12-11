@@ -52848,5 +52848,17 @@
     "news_category": "world",
     "correction_type": "other",
     "time_to_correct_hours": 7.47
+  },
+  {
+    "id": 1796994526644,
+    "date": "2026-12-11T07:21:19.573Z",
+    "title": "Store bussproblemer i Vestfold: Manglet sjåfører til 22 vakter fredag",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/store-bussproblemer-i-vestfold-manglet-sjaforer-til-22-vakter-fredag-1535679",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
