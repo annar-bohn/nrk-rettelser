@@ -52926,5 +52926,17 @@
     "news_category": "world",
     "correction_type": "other",
     "time_to_correct_hours": 2.4
+  },
+  {
+    "id": 1797133446118,
+    "date": "2026-12-12T06:45:11.287Z",
+    "title": "Over 1700 skadde og 11 døde etter eksplosjon",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/over-1700-skadde-og-11-dode-etter-eksplosjon-1535794",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
