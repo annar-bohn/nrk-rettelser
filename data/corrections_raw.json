@@ -52952,5 +52952,29 @@
     "news_category": "world",
     "correction_type": "other",
     "time_to_correct_hours": 10.55
+  },
+  {
+    "id": 1797249178979,
+    "date": "2026-12-14T05:25:01+01:00",
+    "title": "Norske elever leser dårligere: – Det starter i hjemmet",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse: I en tidligere versjon i saken sto det at en av fire barn under ti år ikke blir lest for hjemme. Dette er feil. Det er endret til: En av fire foreldre leser ikke for barna sine. Rettelsen ble gjort 14.12.2026 klokken 10.40.",
+    "correction": "Rettelse: I en tidligere versjon i saken sto det at en av fire barn under ti år ikke blir lest for hjemme. Dette er feil. Det er endret til: En av fire foreldre leser ikke for barna sine. Rettelsen ble gjort 14.12.2026 klokken 10.40.",
+    "url": "https://www.nrk.no/ostfold/xl/barn-leser-darligere_-_-det-er-mye-du-kan-bidra-med-hjemme-1.18084455",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1797249184080,
+    "date": "2026-12-13T14:19:00.384Z",
+    "title": "Ny veke med barnehagestreik",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Retting: I ein tidlegare versjon av denne artikkelen stod det at fagforbunda vil ha ytingspensjon, men dette blei retta kl. 9.25 14. desember 2026 til at dei vil ha ein hybridpensjon.",
+    "correction": "Retting: I ein tidlegare versjon av denne artikkelen stod det at fagforbunda vil ha ytingspensjon, men dette blei retta kl. 9.25 14. desember 2026 til at dei vil ha ein hybridpensjon.",
+    "url": "https://www.nrk.no/artikkel/ny-veke-med-barnehagestreik-1535849",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
