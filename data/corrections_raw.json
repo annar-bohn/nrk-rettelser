@@ -53004,5 +53004,17 @@
     "news_category": "economy",
     "correction_type": "factual_error",
     "time_to_correct_hours": 18.12
+  },
+  {
+    "id": 1797326224890,
+    "date": "2026-12-13T20:05:40+01:00",
+    "title": "Knusende seier til Rosenborg over KFUM: – Det føles utrolig deilig",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Korrigering 14.desember klokka 18.53: I en tidligere versjon av artikkelen hadde vi skrevet at Chiakha haddepassertSigurd Rushfeld sin gamle rekord. Det stemmer ikke. Rushfeld scoret 27 mål i 1998 og 25 mål i 1997. Dette er nå lagt inn i artikkelen.",
+    "correction": "Korrigering 14.desember klokka 18.53: I en tidligere versjon av artikkelen hadde vi skrevet at Chiakha haddepassertSigurd Rushfeld sin gamle rekord. Det stemmer ikke. Rushfeld scoret 27 mål i 1998 og 25 mål i 1997. Dette er nå lagt inn i artikkelen.",
+    "url": "https://www.nrk.no/trondelag/rosenborg-er-sikret-tredjeplassen-i-eliteserien_-_-det-foles-utrolig-deilig-1.18096530",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
