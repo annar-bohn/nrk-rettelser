@@ -53108,5 +53108,29 @@
     "news_category": "economy",
     "correction_type": "misleading_title",
     "time_to_correct_hours": 2.36
+  },
+  {
+    "id": 1797438919814,
+    "date": "2026-12-16T08:59:00.127Z",
+    "title": "Påkjøring til E18 åpnet etter kjedekollisjon",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/pakjoring-til-e18-apnet-etter-kjedekollisjon-1536173",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1797439109398,
+    "date": "2026-12-16T10:30:12.633Z",
+    "title": "Vil ha tilfluktsrom ved St. Olavs hospital",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/vil-ha-tilfluktsrom-ved-st-olavs-hospital-1536197",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
