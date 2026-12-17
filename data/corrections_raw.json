@@ -53160,5 +53160,29 @@
     "news_category": "health",
     "correction_type": "other",
     "time_to_correct_hours": 3.67
+  },
+  {
+    "id": 1797509564266,
+    "date": "2026-12-17T06:26:32.571Z",
+    "title": "Vogntog sakset: Stengte E6",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/vogntog-sakset-stengte-e6-1536285",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1797509662847,
+    "date": "2026-12-17T08:30:25.861Z",
+    "title": "EU-razzia hos Spanias ytre høyre-parti",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/eu-razzia-hos-spanias-ytre-hoyre-parti-1536298",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
