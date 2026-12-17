@@ -53171,7 +53171,21 @@
     "url": "https://www.nrk.no/artikkel/vogntog-sakset-stengte-e6-1536285",
     "auto": true,
     "source": "sitemap",
-    "qa_status": "pending"
+    "qa_status": "not_a_correction",
+    "headline": "Vogntog sakset: Stengte E6",
+    "nrk_section": "artikkel",
+    "publication_date": "2026-12-17T06:26:32.571Z",
+    "modified_date": "2026-12-17T07:42:23.743Z",
+    "intro_text": "Et vogntog stanset på E6 i Hamarøy. Veien er åpnet, men det er forsinkelser på stedet.",
+    "journalist": "Adrian Frederic Bertsch Sollund",
+    "responsible_editor": "",
+    "article_body": "Hovedemne: Trafikk Vogntog sakset: Stengte E6 Et vogntog stanset på E6 i Hamarøy. Veien er åpnet, men det er forsinkelser på stedet. STENGT: Slik sto lastebilen. Foto: Steigen Bilberging Hovedemne: Trafikk Vogntog sakset: Stengte E6 Et vogntog stanset på E6 i Hamarøy. Veien er åpnet, men det er forsinkelser på stedet. Adrian Frederic Bertsch Sollund Journalist Publisert 17. des. kl. 07:26 Oppdatert 17. des. kl. 08:42 Artikkelen er oppdatert, last inn på nytt Saken oppdateres Oppdatert 17. des. kl. 08:42 Nyhetstips Vet du noe om saken? Tips oss! På E6 like ved Tømmernestunellen i Hamarøy skal et vogntog ha sakset. Planen er at det skal berges rundt klokken åtte, opplyser trafikkoperatør Morten Fjellheim. Veien var stengt under bergingen, ifølge trafikkoperatør Morten Fjellheim som la til at det trolig ikke ville ta lang tid. Han forteller at det ikke er meldt om andre ulykker i området. Onsdag var det gult farevarsel om is i indre deler av Nordland. Vegtrafikksentralen meldte om glatte forhold i hele fylket. – Det er glatt over hele fjøla og utfordrende kjøreforhold i hele Nordland i dag, sa trafikkoperatør Morten Åkvik i vegtrafikksentralen til NRK. – Folk må ta det med ro og kjøre forsiktig. Publisert 17. des. kl. 07:26 Oppdatert 17. des. kl. 08:42 Tilknyttede emner til denne saken Veier Tungtransport Hamarøy Trafikk",
+    "correction_description": "",
+    "correction_text_extract": "",
+    "correction_date": null,
+    "news_category": "local",
+    "correction_type": "other",
+    "time_to_correct_hours": 1.26
   },
   {
     "id": 1797509662847,
@@ -53183,6 +53197,20 @@
     "url": "https://www.nrk.no/artikkel/eu-razzia-hos-spanias-ytre-hoyre-parti-1536298",
     "auto": true,
     "source": "sitemap",
-    "qa_status": "pending"
+    "qa_status": "not_a_correction",
+    "headline": "EU-razzia hos Spanias ytre høyre-parti",
+    "nrk_section": "artikkel",
+    "publication_date": "2026-12-17T08:30:25.861Z",
+    "modified_date": "2026-12-17T08:42:08.572Z",
+    "intro_text": "EUs påtalemyndighet har gjennomført en razzia ved det spanske ytre høyre-partiet Vox' kontorer i Madrid.",
+    "journalist": "Helge Aadland Carlsen",
+    "responsible_editor": "",
+    "article_body": "Hovedemne: Spania EU-razzia hos Spanias ytre høyre-parti EUs påtalemyndighet har gjennomført en razzia ved det spanske ytre høyre-partiet Vox' kontorer i Madrid. GRANSKES: Santiago Abascal er partileder for Vox. Nå etterforskes partiet for svindel. Foto: Matteo Minnella / Reuters / NTB Hovedemne: Spania EU-razzia hos Spanias ytre høyre-parti EUs påtalemyndighet har gjennomført en razzia ved det spanske ytre høyre-partiet Vox' kontorer i Madrid. Helge Aadland Carlsen Journalist Kilde: NTB Publisert 17. des. kl. 09:30 Oppdatert 17. des. kl. 09:42 Artikkelen er oppdatert, last inn på nytt Saken oppdateres Oppdatert 17. des. kl. 09:42 Bakteppet er mistanke om svindel mot EUs budsjett, misbruk av offentlige midler og forfalskning, heter det i en pressemelding fra EUs påtalemyndighet (EPPO). I forbindelse med etterforskingen har EUs sjefpåtalansvarlig bedt om å oppheve immuniteten til Jorge Buxadé, som er medlem av EU-parlamentet. EPPO får bistand fra spansk politis enhet for bedrageri og skattekriminalitet. De vil ikke gi ytterligere opplysninger om aksjonen på det nåværende tidspunkt. Les også Vox tar ytre høyre til makten i Spania Høyresiden fikk et solid flertall i valget i Spania i slutten av november, takket være stor framgang for ytre høyre-partiet Vox. Vox fikk 16,1 prosent oppslutning ved valget i november og er i regjeringssamtaler med Det konservative folkepartiet (PP). En ny regjering er ventet å tiltre etter nyttår. Nyhetstips Vet du noe om saken? Tips oss! Publisert 17. des. kl. 09:30 Oppdatert 17. des. kl. 09:42 Tilknyttede emner til denne saken EU Politikk Spania Økonomisk kriminalitet",
+    "correction_description": "",
+    "correction_text_extract": "",
+    "correction_date": null,
+    "news_category": "politics",
+    "correction_type": "other",
+    "time_to_correct_hours": 0.2
   }
 ]
