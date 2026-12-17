@@ -53212,5 +53212,17 @@
     "news_category": "politics",
     "correction_type": "other",
     "time_to_correct_hours": 0.2
+  },
+  {
+    "id": 1797543655259,
+    "date": "2026-12-17T10:34:02.273Z",
+    "title": "Havnedirektøren fritas fra arbeidsplikten",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: I en tidligere versjon siterte NRKAftenpostenom at Nasjonal sikkerhetsmyndighet (NSM) hadde suspendert hans autorisasjon til gradert informasjon. Dette stemmer ikke og er endret.",
+    "correction": "RETTELSE: I en tidligere versjon siterte NRKAftenpostenom at Nasjonal sikkerhetsmyndighet (NSM) hadde suspendert hans autorisasjon til gradert informasjon. Dette stemmer ikke og er endret.",
+    "url": "https://www.nrk.no/artikkel/havnedirektoren-fritas-fra-arbeidsplikten-1536316",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
