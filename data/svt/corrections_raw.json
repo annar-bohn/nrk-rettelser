@@ -5848,5 +5848,35 @@
     "news_category": "politics",
     "correction_type": "factual_error",
     "time_to_correct_hours": 3.36
+  },
+  {
+    "id": 1797543971033,
+    "url": "https://www.svt.se/nyheter/utrikes/trumps-veto-rostas-ned-av-representanthuset",
+    "date": "2026-12-17T16:51:37+01:00",
+    "title": "Ja till att upphäva Trumps veto",
+    "correction": "I en tidigare version uppgavs röstsiffrorna i representanthuset vara 321-3. Det är fel. Rätt är röstsiffrorna 415-5.",
+    "correction_text_raw": "I en tidigare version uppgavs röstsiffrorna i representanthuset vara 321-3. Det är fel. Rätt är röstsiffrorna 415-5.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/utrikes",
+    "publication_date": "2026-12-17T16:51:37+01:00",
+    "modified_date": "2026-12-17T21:38:31+01:00"
+  },
+  {
+    "id": 1797544038789,
+    "url": "https://www.svt.se/nyheter/lokalt/norrbotten/hovratten-andrar-dom-lvu-pappan-doms-till-fangelse",
+    "date": "2026-12-17T14:23:38+01:00",
+    "title": "Hovrätten ändrar dom – LVU-pappan döms till fängelse",
+    "correction": "Hovrätten för Övre Norrland ändrar tingsrättens dom och dömer mannen i den så kallade LVU-härvan till åtta månaders fängelse för grovt barnpornografibrott. Avgörandet kommer sedan åklagaren rättat den datummiss som tidigare ledde till ett frikännande.",
+    "correction_text_raw": "Hovrätten för Övre Norrland ändrar tingsrättens dom och dömer mannen i den så kallade LVU-härvan till åtta månaders fängelse för grovt barnpornografibrott. Avgörandet kommer sedan åklagaren rättat den datummiss som tidigare ledde till ett frikännande.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/lokalt/norrbotten",
+    "publication_date": "2026-12-17T14:23:38+01:00",
+    "modified_date": "2026-12-17T16:14:34+01:00"
   }
 ]
