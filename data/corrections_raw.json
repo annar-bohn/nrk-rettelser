@@ -53238,5 +53238,29 @@
     "news_category": "local",
     "correction_type": "source_error",
     "time_to_correct_hours": 5.4
+  },
+  {
+    "id": 1797594670149,
+    "date": "2026-12-01T11:16:06.755Z",
+    "title": "Forsvarsskip i nesten-kollisjon: – Det styggaste eg har sett",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "NRK retter: I ein tidlegare versjon av denne saka sto det at fartøya var rundt 200 meter frå kvarandre på det næraste. Det riktige er at dei to båtane var 0,19 nautiske mil frå kvarandre. Det tilsvarar rundt 352 meter. | Oppdatering 18.12: Etter publisering av denne saka har heile lydloggen frå hendinga blitt publisert.Les saka om dette her.",
+    "correction": "NRK retter: I ein tidlegare versjon av denne saka sto det at fartøya var rundt 200 meter frå kvarandre på det næraste. Det riktige er at dei to båtane var 0,19 nautiske mil frå kvarandre. Det tilsvarar rundt 352 meter. | Oppdatering 18.12: Etter publisering av denne saka har heile lydloggen frå hendinga blitt publisert.Les saka om dette her.",
+    "url": "https://www.nrk.no/artikkel/forsvarsskip-i-nesten-kollisjon-det-styggaste-eg-har-sett-1534485",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1797594670933,
+    "date": "2026-12-02T20:21:36.474Z",
+    "title": "Legg skulda på fregatten etter nesten-ulukka: – Veldig spesielt",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Oppdatering 18.12: Etter publisering av denne saka har heile lydloggen frå hendinga blitt publisert.Les saka om dette her.",
+    "correction": "Oppdatering 18.12: Etter publisering av denne saka har heile lydloggen frå hendinga blitt publisert.Les saka om dette her.",
+    "url": "https://www.nrk.no/artikkel/legg-skulda-pa-fregatten-etter-nesten-ulukka-veldig-spesielt-1534609",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
