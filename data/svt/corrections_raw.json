@@ -5934,12 +5934,23 @@
     "title": "En dödad efter Hizbollah-protester i Libanon",
     "correction": "Rättelse: I en tidigare version av texten stod det att två personer dödats, men bara en person har bekräftats död.",
     "correction_text_raw": "Rättelse: I en tidigare version av texten stod det att två personer dödats, men bara en person har bekräftats död.",
-    "qa_status": "pending",
+    "qa_status": "genuine_correction",
     "auto": true,
     "source": "sitemap",
     "outlet": "svt",
     "section": "nyheter/utrikes",
     "publication_date": "2026-12-20T16:51:12+01:00",
-    "modified_date": "2026-12-20T21:16:56+01:00"
+    "modified_date": "2026-12-20T21:16:56+01:00",
+    "headline": "En dödad efter Hizbollah-protester i Libanon",
+    "intro_text": "En har dödats och flera skadats i en skjutning i Beirut, skriver Reuters. Det skedde kort efter en massdemonstration mot Libanons regering som organiserades av Hizbollah. Libanons armé uppger att gärningsmannen är gripen.",
+    "journalist": "Nora Holand",
+    "responsible_editor": "Karin Ekman",
+    "article_body": "Javascript är avstängt Javascript måste vara påslaget för att kunna spela video Läs mer om webbläsarstöd Libanons armé har skickat trupper till Beirut för att säkra området. Foto: IBRAHIM AMRO En dödad efter Hizbollah-protester i Libanon Uppdaterad idag 21:16 Publicerad idag 16:51 En har dödats och flera skadats i en skjutning i Beirut, skriver Reuters. Det skedde kort efter en massdemonstration mot Libanons regering som organiserades av Hizbollah. Libanons armé uppger att gärningsmannen är gripen. På söndagen organiserade Iranstödda Hizbollah en stor anti-regerings-demonstration i Beirut. Hizbollah är både en väpnad rörelse och ett politiskt parti, och gruppens militära gren är terrorklassad av EU. Kort efter att demonstrationen började upplösas ägde en skottlossning rum, enligt säkerhetskällor. Det rapporterar nyhetsbyrån Reuters. En dödades och flera till har skadats. Det är inte omedelbart tydligt vad som ledde till skjutningen och huruvida de skjutna är demonstranter. Premiärministern: ”Hårdaste straffet” Libanons armé har skickat trupper till platsen för att säkra området, och skytten är gripen, uppger dem. Libanons premiärminister Nawaf Salam har beordrat en domare att genomföra en snabb utredning av gärningsmannens identitet, och sa att alla inblandade kommer få ”det hårdaste straffet”, enligt ett uttalande från hans kansli. Demonstrerar mot regeringen Hizbollah anordnar nästan dagliga protester, efter förvärrade konflikter mellan gruppen och regeringen senaste veckorna. Syftet är att tvinga regeringen att ta tillbaka beslut om att avväpna Hizbollah. Detta efter att regeringen överlämnat ärendet om en beslagtagen Hizbollah-last med sprängämnen till landets högsta domstol, som har hand om brott mot den nationella säkerheten. Söndagens demonstration mot regeringen är gruppens hittills största, skriver Reuters. I ett tal på storskärm till demonstranterna sa Hizbollahs ledare Naim Qassem att protesterna skulle fortsätta, och att det inte ”finns några gränser” för deras agerande. Hizbollahs motståndare menar att gruppen drar in Libanon i krig som landet bör stå utanför och undergräver staten, medan Hizbollah menar att dess vapenarsenal är nödvändig för att stå emot Israel. Rättelse: I en tidigare version av texten stod det att två personer dödats, men bara en person har bekräftats död. Hizbollah Skjutningar och skottlossningar Libanon Relaterat 3 min Libaneser skördar oliver till ljudet av stridsflyg 23 november 2026 Nora Holand Ansvarig utgivare: Karin Ekman Uppdaterad 20 december 2026 kl 21:16 Publicerad 20 december 2026 kl 16:51 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
+    "correction_description": "Antalet döda har korrigerats från två till en person.",
+    "correction_text_extract": "Rättelse: I en tidigare version av texten stod det att två personer dödats, men bara en person har bekräftats död.",
+    "correction_date": "2026-12-20",
+    "news_category": "world",
+    "correction_type": "wrong_number",
+    "time_to_correct_hours": 4.43
   }
 ]
