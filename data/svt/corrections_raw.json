@@ -5952,5 +5952,20 @@
     "news_category": "world",
     "correction_type": "wrong_number",
     "time_to_correct_hours": 4.43
+  },
+  {
+    "id": 1797861692430,
+    "url": "https://www.svt.se/nyheter/lokalt/varmland/inte-avtjanat-straff-doms-for-nya-valdtakter-mot-barn",
+    "date": "2026-12-21T12:37:20+01:00",
+    "title": "Inte avtjänat straff – döms för nya våldtäkter mot barn",
+    "correction": "Rättelse: I en tidigare version av artikeln stod att skadeståndet var 370 000 kronor, det stämmer inte. Skadeståndsbeloppet är uppemot en miljon kronor.",
+    "correction_text_raw": "Rättelse: I en tidigare version av artikeln stod att skadeståndet var 370 000 kronor, det stämmer inte. Skadeståndsbeloppet är uppemot en miljon kronor.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/lokalt/varmland",
+    "publication_date": "2026-12-21T12:37:20+01:00",
+    "modified_date": "2026-12-21T14:49:25+01:00"
   }
 ]
