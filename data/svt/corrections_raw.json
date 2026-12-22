@@ -5973,5 +5973,35 @@
     "responsible_editor": "Frank Stenström",
     "article_body": "Inte avtjänat straff – döms för nya våldtäkter mot barn Uppdaterad idag 15:06 Publicerad idag 12:37 Han blev villkorligt frigiven i maj 2025. Innan mannen avtjänat sitt straff döms han i Värmlands tingsrätt för elva nya fall av våldtäkt mot barn. Straffet blir sju års fängelse och sammanlagt uppemot en miljon kronor i skadestånd. 2022 dömdes mannen av hovrätten för grov våldtäkt mot barn, grovt utnyttjande av barn och våldtäkt mot barn. I domen som meddelades under måndagen skriver tingsrätten att mannen nu döms för ”nästan identiska brott”– innan han hunnit avtjäna sitt tidigare straff. Framför allt har mannen fått offren att utföra sexuella handlingar på sig själva, som rätten liknar med samlag, och sedan skicka videos på det till sig, vilket uppfyller kraven för våldtäkt mot barn. Rättelse: I en tidigare version av artikeln stod att skadeståndet var 370 000 kronor, det stämmer inte. Skadeståndsbeloppet är uppemot en miljon kronor. Värmlands tingsrätt Viktor Fridén Ansvarig utgivare: Frank Stenström Uppdaterad 21 december 2026 kl 15:06 Publicerad 21 december 2026 kl 12:37 Hittat språk- eller faktafel i texten? Skriv och berätta. Så arbetar vi SVT:s nyheter ska stå för saklighet och opartiskhet. Det vi publicerar ska vara sant och relevant. Vid akuta nyhetslägen kan det vara svårt att få alla fakta bekräftade, då ska vi berätta vad vi vet – och inte vet. Läs mer om hur vi arbetar.",
     "time_to_correct_hours": 2.2
+  },
+  {
+    "id": 1797897808403,
+    "url": "https://www.svt.se/nyheter/utrikes/tusentals-demonstrerar-i-tel-aviv-netanyahu-stolt",
+    "date": "2026-12-19T23:10:24+01:00",
+    "title": "Tusentals demonstrerar i Tel Aviv – Netanyahu: ”Stolt”",
+    "correction": "Rättelse: I en tidigare version av artikeln skrev vi att Tel Aviv är Israels huvudstad. Rätt är att Israel betraktar Jerusalem som sin huvudstad. Sverige och många andra länder erkänner inte Israels anspråk på hela staden.",
+    "correction_text_raw": "Rättelse: I en tidigare version av artikeln skrev vi att Tel Aviv är Israels huvudstad. Rätt är att Israel betraktar Jerusalem som sin huvudstad. Sverige och många andra länder erkänner inte Israels anspråk på hela staden.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/utrikes",
+    "publication_date": "2026-12-19T23:10:24+01:00",
+    "modified_date": "2026-12-21T17:30:56+01:00"
+  },
+  {
+    "id": 1797897818930,
+    "url": "https://www.svt.se/nyheter/inrikes/indexeringen-pa-elskatt-slopas-1-februari",
+    "date": "2026-12-21T14:26:33+01:00",
+    "title": "Regeringen vill pausa indexeringen på elskatt",
+    "correction": "Rättelse: I en tidigare version av texten stod det att indexeringen på elskatt slopas. Rätt är att den slopas tillfälligt.",
+    "correction_text_raw": "Rättelse: I en tidigare version av texten stod det att indexeringen på elskatt slopas. Rätt är att den slopas tillfälligt.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/inrikes",
+    "publication_date": "2026-12-21T14:26:33+01:00",
+    "modified_date": "2026-12-21T16:51:01+01:00"
   }
 ]
