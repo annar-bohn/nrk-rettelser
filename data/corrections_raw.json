@@ -53368,5 +53368,17 @@
     "news_category": "technology",
     "correction_type": "missing_context",
     "time_to_correct_hours": null
+  },
+  {
+    "id": 1797979248816,
+    "date": "2026-12-22T13:32:44.591Z",
+    "title": "Ødela fire hønsehaukreir - nå er hogstselskapet dømt",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "NRK presiserer 22.12.26 klokken 19.50: I en tidligere versjon av saken brukte vi formuleringen skogselskapet. Det er nå endret til hogstselskapet, selskapet eller Glommen Mjøsen Skog.",
+    "correction": "NRK presiserer 22.12.26 klokken 19.50: I en tidligere versjon av saken brukte vi formuleringen skogselskapet. Det er nå endret til hogstselskapet, selskapet eller Glommen Mjøsen Skog.",
+    "url": "https://www.nrk.no/artikkel/odela-fire-honsehaukreir-na-er-hogstselskapet-domt-1536784",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
