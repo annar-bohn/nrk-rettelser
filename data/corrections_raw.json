@@ -53290,5 +53290,17 @@
     "news_category": "local",
     "correction_type": "other",
     "time_to_correct_hours": 370.09
+  },
+  {
+    "id": 1797897709532,
+    "date": "2026-12-21T18:58:10.184Z",
+    "title": "Myhre etter at HamKam reddet plassen: – Mye følelser",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/myhre-etter-at-hamkam-reddet-plassen-mye-folelser-1536709",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
