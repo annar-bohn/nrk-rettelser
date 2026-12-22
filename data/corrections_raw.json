@@ -53327,7 +53327,21 @@
     "url": "https://www.nrk.no/nyheter/aserbajdsjan-1.13935845",
     "auto": true,
     "source": "search",
-    "qa_status": "pending"
+    "qa_status": "genuine_correction",
+    "headline": "Aserbajdsjan",
+    "nrk_section": "nyheter",
+    "publication_date": "2018-02-26T22:33:31+01:00",
+    "modified_date": "2026-12-22T04:31:21+01:00",
+    "intro_text": "",
+    "journalist": "",
+    "responsible_editor": "",
+    "article_body": "22. desember 2026 kl. 04:31 Aserbajdsjan Journalist døde i fengsel i Aserbajdsjan En journalist som har sittet fengslet to år i Aserbajdsjan, har dødd av hjerteinfarkt. Natig Javadli (55) døde i et fengsel i hovedstaden Baku, opplyser advokaten hans til medier i landet. Dødsfallet bekreftes av justisdepartementet i Aserbajdsjan. Departementet opplyser at dødsfallet skal granskes, og at det skal gjennomføres obduksjon for å fastslå dødsårsaken, skriver NTB. Foto: AP,NTB",
+    "correction_description": "NRK presiserer at meldinger om luftangrep gjaldt provinsen Vest-Aserbajdsjan i Iran, ikke landet Aserbajdsjan.",
+    "correction_text_extract": "RETTELSE: I en tidligere versjon av denne meldingen skrev NRK at det var meldinger om et luftangrep vest i Aserbajdsjan. Dette stemmer ikke. Det riktige er at en provins i Iran, som heter Vest-Aserbajdsjan, er rammet av luftangrep.",
+    "correction_date": "2026-12-22",
+    "news_category": "world",
+    "correction_type": "wrong_location",
+    "time_to_correct_hours": null
   },
   {
     "id": 1797945478352,
@@ -53339,6 +53353,20 @@
     "url": "https://www.nrk.no/nyheter/elon-musk-1.15091299",
     "auto": true,
     "source": "search",
-    "qa_status": "pending"
+    "qa_status": "genuine_correction",
+    "headline": "Elon Musk",
+    "nrk_section": "nyheter",
+    "publication_date": "2020-07-15T23:15:59+02:00",
+    "modified_date": "2026-12-22T05:38:20+01:00",
+    "intro_text": "",
+    "journalist": "",
+    "responsible_editor": "",
+    "article_body": "22. desember 2026 kl. 05:38 Elon Musk SpaceX Vellykket Starship-oppskyting – bærerakett vendte tilbake SpaceX har for første gang klart å fange bæreraketten Super Heavy V3 på oppskytingsplattformen i Texas etter oppskytingen av Starship, skriver NTB. – Vi fanget bæreraketten, skriver SpaceX-sjef Elon Musk på X. Starship er på sin 16. testflyging og skal etter planen slippe ut over 20 Starlink-satellitter før den forsøker å vende tilbake tirsdag. Oppskytingen ble utsatt fra søndag på grunn av drivstofflekkasje og værforhold. I en tidligere versjon av meldingen gikk det ikke klart frem at det var første gang V3-versjonen av Super Heavy er fanget. Tidligere er V2-versjoner fanget. Foto: Eric Gay / AP,NTB",
+    "correction_description": "Presisering om at det var første gang V3-versjonen av bæreraketten Super Heavy ble fanget, da tidligere fangster gjaldt V2-versjoner.",
+    "correction_text_extract": "I en tidligere versjon av meldingen gikk det ikke klart frem at det var første gang V3-versjonen av Super Heavy er fanget. Tidligere er V2-versjoner fanget.",
+    "correction_date": "2026-12-22",
+    "news_category": "technology",
+    "correction_type": "missing_context",
+    "time_to_correct_hours": null
   }
 ]
