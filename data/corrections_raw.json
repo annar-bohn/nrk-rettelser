@@ -53316,5 +53316,29 @@
     "news_category": "sports",
     "correction_type": "other",
     "time_to_correct_hours": 1.1
+  },
+  {
+    "id": 1797945439745,
+    "date": "2026-12-22T04:31:21+01:00",
+    "title": "Aserbajdsjan",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "RETTELSE: I en tidligere versjon av denne meldingen skrev NRK at det var meldinger om et luftangrep vest i Aserbajdsjan. Dette stemmer ikke. Det riktige er at en provins i Iran, som heter Vest-Aserbajdsjan, er rammet av luftangrep.",
+    "correction": "RETTELSE: I en tidligere versjon av denne meldingen skrev NRK at det var meldinger om et luftangrep vest i Aserbajdsjan. Dette stemmer ikke. Det riktige er at en provins i Iran, som heter Vest-Aserbajdsjan, er rammet av luftangrep.",
+    "url": "https://www.nrk.no/nyheter/aserbajdsjan-1.13935845",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1797945478352,
+    "date": "2026-12-22T05:38:20+01:00",
+    "title": "Elon Musk",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "I en tidligere versjon av meldingen gikk det ikke klart frem at det var første gang V3-versjonen av Super Heavy er fanget. Tidligere er V2-versjoner fanget.",
+    "correction": "I en tidligere versjon av meldingen gikk det ikke klart frem at det var første gang V3-versjonen av Super Heavy er fanget. Tidligere er V2-versjoner fanget.",
+    "url": "https://www.nrk.no/nyheter/elon-musk-1.15091299",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
