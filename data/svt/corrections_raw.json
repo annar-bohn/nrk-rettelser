@@ -6030,5 +6030,20 @@
     "news_category": "politics",
     "correction_type": "missing_context",
     "time_to_correct_hours": 2.41
+  },
+  {
+    "id": 1798065185622,
+    "url": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
+    "date": "2026-12-23T16:35:48+01:00",
+    "title": "Strömmen tillbaka i Kalmar",
+    "correction": "Enligt Per-Martin Carlsson körde sjukhuset på reservkraft, vilket också stod i en tidigare version av artikeln. Men till SVT nekar Kalmar läns presstalesperson uppgifterna.",
+    "correction_text_raw": "Enligt Per-Martin Carlsson körde sjukhuset på reservkraft, vilket också stod i en tidigare version av artikeln. Men till SVT nekar Kalmar läns presstalesperson uppgifterna.",
+    "qa_status": "pending",
+    "auto": true,
+    "source": "sitemap",
+    "outlet": "svt",
+    "section": "nyheter/lokalt/smaland",
+    "publication_date": "2026-12-23T16:35:48+01:00",
+    "modified_date": "2026-12-23T22:08:22+01:00"
   }
 ]
