@@ -53420,5 +53420,29 @@
     "news_category": "politics",
     "correction_type": "factual_error",
     "time_to_correct_hours": 5.34
+  },
+  {
+    "id": 1798030608345,
+    "date": "2026-12-22T18:21:40.165Z",
+    "title": "Fakkeltog for Odd Rune Berg før dommen: – Det henger ikke på greip",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Rettelse:NRK har sitert flere kilder i Kirkenes på at Odd Rune Berg betalte en bot etter at han ble tatt på grensa. Hans russiske forsvarer sier til NRK at det ikke stemmer. Saken ble rettet 23.12.26 klokka 12.17.",
+    "correction": "Rettelse:NRK har sitert flere kilder i Kirkenes på at Odd Rune Berg betalte en bot etter at han ble tatt på grensa. Hans russiske forsvarer sier til NRK at det ikke stemmer. Saken ble rettet 23.12.26 klokka 12.17.",
+    "url": "https://www.nrk.no/artikkel/fakkeltog-for-odd-rune-berg-for-dommen-det-henger-ikke-pa-greip-1536809",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1798030614213,
+    "date": "2026-12-21T15:33:25.898Z",
+    "title": "Arrestert først eit halvt år etter patron-tabben på grensa",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Retting:I den første versjonen av saka siterte NRK ein av støttespelarane som sa at Berg hadde betalt ei bot då han vart stoppa med patronene. Det er ikkje rett, seier den russiske advokaten hans til NRK. Opplysninga vart endra 23. desember klokka 9.30.",
+    "correction": "Retting:I den første versjonen av saka siterte NRK ein av støttespelarane som sa at Berg hadde betalt ei bot då han vart stoppa med patronene. Det er ikkje rett, seier den russiske advokaten hans til NRK. Opplysninga vart endra 23. desember klokka 9.30.",
+    "url": "https://www.nrk.no/artikkel/arrestert-forst-eit-halvt-ar-etter-patron-tabben-pa-grensa-1536684",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
