@@ -53394,5 +53394,17 @@
     "news_category": "crime",
     "correction_type": "other",
     "time_to_correct_hours": 5.47
+  },
+  {
+    "id": 1797999589385,
+    "date": "2026-12-22T17:47:26.659Z",
+    "title": "Truer med retts­sak – mener regjeringen presser på dem 2000 tam­rein",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "NRK korrigerer 22.12.26 klokken 23.50: I en tidligere versjon skrev vi at Fosen var delt i Fæmund sjite og Nord-Fosen siida. Det er feil, det riktige skal være Nord-Fosen siida og Sør-Fosen sjite. Intervjuet med leder av Fæmund sjite er derfor fjernet fra saken. NRK beklager det inntrufne.",
+    "correction": "NRK korrigerer 22.12.26 klokken 23.50: I en tidligere versjon skrev vi at Fosen var delt i Fæmund sjite og Nord-Fosen siida. Det er feil, det riktige skal være Nord-Fosen siida og Sør-Fosen sjite. Intervjuet med leder av Fæmund sjite er derfor fjernet fra saken. NRK beklager det inntrufne.",
+    "url": "https://www.nrk.no/artikkel/truer-med-rettssak-mener-regjeringen-presser-pa-dem-2000-tamrein-1536707",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
