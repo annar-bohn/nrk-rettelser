@@ -53524,5 +53524,17 @@
     "news_category": "technology",
     "correction_type": "other",
     "time_to_correct_hours": 1.41
+  },
+  {
+    "id": 1798171768365,
+    "date": "2026-12-24T20:18:36.860Z",
+    "title": "Vipps beklagar trøbbel på julaftan",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
