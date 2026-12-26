@@ -53561,6 +53561,20 @@
     "url": "https://www.nrk.no/nyheter/datasikkerhet-1.13617152",
     "auto": true,
     "source": "search",
-    "qa_status": "pending"
+    "qa_status": "genuine_correction",
+    "headline": "Datasikkerhet",
+    "nrk_section": "nyheter",
+    "publication_date": "2017-07-26T06:18:11+02:00",
+    "modified_date": "2026-12-25T18:35:47+01:00",
+    "intro_text": "",
+    "journalist": "",
+    "responsible_editor": "",
+    "article_body": "25. desember 2026 kl. 18:35 Datasikkerhet Dataangrep hos underleverandør til helseforetakene– pasientinfo kan være på avveie En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder de regionale helseforetakene. Opplysninger om pasienter kan være på avveie. Det opplyser alle de fire regionale helseforetakende i likelydende pressemeldinger første juledag. Både telefonnumre og innhold i meldinger til pasienter kan være lekket. I en tidligere versjon av meldingen stod det feilaktig at det var et dataangrep hos en leverandør av Helsenorge. Det riktige er at det gjaldt de regionale helseforetakene. Feilen ble rettet fredag kveld klokken 23.10 (NTB)",
+    "correction_description": "Det ble feilaktig oppgitt at dataangrepet rammet en leverandør av Helsenorge. Det korrekte er at det gjaldt de regionale helseforetakene.",
+    "correction_text_extract": "I en tidligere versjon av meldingen stod det feilaktig at det var et dataangrep hos en leverandør av Helsenorge. Det riktige er at det gjaldt de regionale helseforetakene. Feilen ble rettet fredag kveld klokken 23.10",
+    "correction_date": "2026-12-25",
+    "news_category": "technology",
+    "correction_type": "factual_error",
+    "time_to_correct_hours": null
   }
 ]
