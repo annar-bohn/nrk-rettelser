@@ -53550,5 +53550,17 @@
     "news_category": "technology",
     "correction_type": "other",
     "time_to_correct_hours": 4.53
+  },
+  {
+    "id": 1798257816619,
+    "date": "2026-12-25T18:35:47+01:00",
+    "title": "Datasikkerhet",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "I en tidligere versjon av meldingen stod det feilaktig at det var et dataangrep hos en leverandør av Helsenorge. Det riktige er at det gjaldt de regionale helseforetakene. Feilen ble rettet fredag kveld klokken 23.10",
+    "correction": "I en tidligere versjon av meldingen stod det feilaktig at det var et dataangrep hos en leverandør av Helsenorge. Det riktige er at det gjaldt de regionale helseforetakene. Feilen ble rettet fredag kveld klokken 23.10",
+    "url": "https://www.nrk.no/nyheter/datasikkerhet-1.13617152",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
