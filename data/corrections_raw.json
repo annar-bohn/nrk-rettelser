@@ -53576,5 +53576,29 @@
     "news_category": "technology",
     "correction_type": "factual_error",
     "time_to_correct_hours": null
+  },
+  {
+    "id": 1798287441173,
+    "date": "2026-12-25T04:25:38.298Z",
+    "title": "Trump varslar svar om Serbia-eksplosjonen",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
+  },
+  {
+    "id": 1798287450243,
+    "date": "2026-12-26T02:21:46.180Z",
+    "title": "Ein person omkom i bustadbrann",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
