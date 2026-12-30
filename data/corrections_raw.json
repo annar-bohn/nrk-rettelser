@@ -53654,5 +53654,17 @@
     "news_category": "local",
     "correction_type": "other",
     "time_to_correct_hours": 1.35
+  },
+  {
+    "id": 1798637593500,
+    "date": "2026-12-30T04:50:27.078Z",
+    "title": "Trump: USAs tålmodighet er ikke ubegrenset",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Artikkelen er oppdatert, last inn på nytt",
+    "correction": "Artikkelen er oppdatert, last inn på nytt",
+    "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+    "auto": true,
+    "source": "sitemap",
+    "qa_status": "pending"
   }
 ]
