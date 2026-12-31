@@ -53680,5 +53680,17 @@
     "news_category": "world",
     "correction_type": "other",
     "time_to_correct_hours": 3.41
+  },
+  {
+    "id": 1798758038495,
+    "date": "2018-09-30T15:12:51+02:00",
+    "title": "Østlandssendingen beklager upresis fremstilling",
+    "what": "Feil i tidligere versjon (automatisk oppdaget)",
+    "correction_text_raw": "Etikk i medieneNRK beklager omtale av arbeidskonflikt i Loppa kommuneBaaroe saemielaavsemistie klæjmatjåanghkoe-aamhtesen mænngan+Vis flereMer om:Etikk i mediene",
+    "correction": "Etikk i medieneNRK beklager omtale av arbeidskonflikt i Loppa kommuneBaaroe saemielaavsemistie klæjmatjåanghkoe-aamhtesen mænngan+Vis flereMer om:Etikk i mediene",
+    "url": "https://www.nrk.no/stor-oslo/ostlandssendingen-beklager-upresis-fremstilling-1.14229163",
+    "auto": true,
+    "source": "search",
+    "qa_status": "pending"
   }
 ]
